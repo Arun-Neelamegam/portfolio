@@ -1,0 +1,101 @@
+CustomerKey,CustomerName,Industry,CustomerSegment,City,Country,Region,CustomerStatus,CreditLimit,RegistrationDate
+CUS001,Dynamic Corporation 001,Automotive,Mid-Market,Guangzhou,China,Asia,Active,100859,2022-01-03
+CUS002,Precision Solutions 002,Pharmaceutical,Enterprise,Birmingham,United Kingdom,Europe,Active,368229,2023-03-29
+CUS003,Advanced Systems 003,HVAC and Refrigeration,Strategic,Marseille,France,Europe,Active,918400,2020-08-26
+CUS004,Dynamic Engineering 004,Pharmaceutical,Enterprise,Houston,USA,North America,Active,234754,2019-10-21
+CUS005,Precision Solutions 005,HVAC and Refrigeration,Small Business,Chennai,India,Asia,Active,47504,2019-01-26
+CUS006,Apex Technologies 006,Chemical Processing,Small Business,Birmingham,United Kingdom,Europe,Active,26646,2019-02-10
+CUS007,Apex Solutions 007,Food and Beverage,Small Business,Chicago,USA,North America,Active,30932,2021-02-06
+CUS008,Precision Group 008,Pharmaceutical,Small Business,Pune,India,Asia,Active,11154,2022-11-25
+CUS009,Industrial Industries 009,Automotive,Enterprise,Brisbane,Australia,Oceania,Inactive,384423,2023-04-24
+CUS010,Apex Engineering 010,Food and Beverage,Enterprise,Delhi,India,Asia,Active,319121,2019-04-09
+CUS011,Apex Solutions 011,Automotive,Mid-Market,Bengaluru,India,Asia,Active,185059,2019-10-28
+CUS012,Precision Engineering 012,Industrial Automation,Mid-Market,Chennai,India,Asia,Active,69830,2021-02-21
+CUS013,Dynamic Systems 013,Chemical Processing,Small Business,Shenzhen,China,Asia,Active,40746,2023-05-22
+CUS014,Global Industries 014,Energy and Utilities,Mid-Market,Guangzhou,China,Asia,Active,152946,2020-09-04
+CUS015,Global Manufacturing 015,Industrial Automation,Strategic,Marseille,France,Europe,Active,911927,2020-03-31
+CUS016,National Engineering 016,Industrial Automation,Enterprise,Chicago,USA,North America,Active,468246,2020-10-05
+CUS017,Advanced Group 017,Chemical Processing,Small Business,Munich,Germany,Europe,Active,44663,2022-02-16
+CUS018,Dynamic Corporation 018,Pharmaceutical,Enterprise,Munich,Germany,Europe,Active,376089,2021-11-09
+CUS019,Apex Systems 019,Energy and Utilities,Enterprise,Brisbane,Australia,Oceania,Active,435362,2021-06-26
+CUS020,Integrated Corporation 020,Energy and Utilities,Enterprise,Bengaluru,India,Asia,Active,277575,2022-08-09
+CUS021,Prime Corporation 021,Food and Beverage,Mid-Market,Manchester,United Kingdom,Europe,Active,174862,2021-09-01
+CUS022,Integrated Systems 022,Chemical Processing,Enterprise,Berlin,Germany,Europe,Active,270313,2021-09-17
+CUS023,National Industries 023,Industrial Automation,Enterprise,Sydney,Australia,Oceania,Inactive,287235,2021-11-20
+CUS024,United Engineering 024,Food and Beverage,Mid-Market,London,United Kingdom,Europe,Active,133613,2019-05-26
+CUS025,Prime Works 025,Energy and Utilities,Enterprise,Manchester,United Kingdom,Europe,Active,468093,2021-11-03
+CUS026,National Industries 026,Automotive,Mid-Market,Berlin,Germany,Europe,Active,188877,2020-11-17
+CUS027,Industrial Manufacturing 027,HVAC and Refrigeration,Small Business,Delhi,India,Asia,Active,26964,2021-11-04
+CUS028,Prime Works 028,Energy and Utilities,Enterprise,Brisbane,Australia,Oceania,Active,209435,2021-01-05
+CUS029,United Manufacturing 029,Food and Beverage,Small Business,Houston,USA,North America,Active,39222,2019-07-12
+CUS030,National Corporation 030,Chemical Processing,Mid-Market,Berlin,Germany,Europe,Active,118385,2020-09-16
+CUS031,Integrated Engineering 031,Automotive,Mid-Market,Frankfurt,Germany,Europe,Active,66364,2022-08-05
+CUS032,Precision Technologies 032,Pharmaceutical,Small Business,Bengaluru,India,Asia,Active,16833,2019-05-10
+CUS033,Global Engineering 033,Industrial Automation,Mid-Market,Nordborg,Denmark,Europe,Active,88304,2020-09-28
+CUS034,Advanced Engineering 034,HVAC and Refrigeration,Strategic,Munich,Germany,Europe,Active,1049639,2022-05-08
+CUS035,Integrated Technologies 035,HVAC and Refrigeration,Enterprise,Nordborg,Denmark,Europe,Active,357164,2020-12-30
+CUS036,United Group 036,Automotive,Mid-Market,Shanghai,China,Asia,Active,88756,2022-10-03
+CUS037,Prime Industries 037,Automotive,Small Business,Copenhagen,Denmark,Europe,Active,33190,2020-09-06
+CUS038,Global Corporation 038,Automotive,Enterprise,Shenzhen,China,Asia,Active,386141,2020-06-15
+CUS039,United Group 039,Pharmaceutical,Strategic,Paris,France,Europe,Active,579459,2022-12-03
+CUS040,Prime Group 040,HVAC and Refrigeration,Small Business,Manchester,United Kingdom,Europe,Active,15486,2023-08-12
+CUS041,Prime Group 041,Energy and Utilities,Small Business,Detroit,USA,North America,Active,11167,2022-06-13
+CUS042,National Works 042,Chemical Processing,Mid-Market,Munich,Germany,Europe,Active,59348,2020-10-03
+CUS043,Advanced Group 043,Industrial Automation,Small Business,Berlin,Germany,Europe,Active,11542,2020-09-22
+CUS044,Integrated Group 044,Food and Beverage,Enterprise,Munich,Germany,Europe,Active,288092,2020-10-01
+CUS045,Industrial Industries 045,HVAC and Refrigeration,Small Business,Paris,France,Europe,Active,11324,2020-11-03
+CUS046,Prime Systems 046,Food and Beverage,Small Business,Birmingham,United Kingdom,Europe,Active,38710,2020-11-09
+CUS047,Advanced Works 047,Energy and Utilities,Small Business,Houston,USA,North America,Active,49298,2023-01-20
+CUS048,Global Group 048,Chemical Processing,Mid-Market,Sydney,Australia,Oceania,Active,86395,2022-02-17
+CUS049,National Systems 049,Industrial Automation,Strategic,Shenzhen,China,Asia,Active,1115650,2019-05-26
+CUS050,Advanced Group 050,Energy and Utilities,Small Business,Chennai,India,Asia,Active,13330,2022-03-18
+CUS051,Integrated Enterprises 051,Food and Beverage,Enterprise,Paris,France,Europe,Active,305787,2020-09-18
+CUS052,National Group 052,Pharmaceutical,Small Business,Houston,USA,North America,Active,48088,2021-06-18
+CUS053,Prime Systems 053,Energy and Utilities,Mid-Market,Munich,Germany,Europe,Active,179473,2023-12-24
+CUS054,Advanced Manufacturing 054,Chemical Processing,Small Business,London,United Kingdom,Europe,Active,18415,2020-07-19
+CUS055,National Works 055,Chemical Processing,Small Business,London,United Kingdom,Europe,Inactive,31168,2019-12-10
+CUS056,Apex Engineering 056,Energy and Utilities,Strategic,London,United Kingdom,Europe,Active,1446693,2022-09-14
+CUS057,National Systems 057,HVAC and Refrigeration,Small Business,Nordborg,Denmark,Europe,Active,20916,2022-01-19
+CUS058,Global Manufacturing 058,Chemical Processing,Enterprise,Paris,France,Europe,Active,221949,2022-10-11
+CUS059,Advanced Enterprises 059,Food and Beverage,Mid-Market,Manchester,United Kingdom,Europe,Active,99922,2020-05-13
+CUS060,Dynamic Manufacturing 060,Pharmaceutical,Mid-Market,Lyon,France,Europe,Active,69198,2020-05-16
+CUS061,National Manufacturing 061,Pharmaceutical,Enterprise,Lyon,France,Europe,Inactive,281317,2019-04-11
+CUS062,Dynamic Technologies 062,Chemical Processing,Mid-Market,Berlin,Germany,Europe,Active,125745,2020-05-11
+CUS063,Global Enterprises 063,HVAC and Refrigeration,Mid-Market,Manchester,United Kingdom,Europe,Active,93088,2023-08-23
+CUS064,Integrated Enterprises 064,Automotive,Enterprise,Mumbai,India,Asia,Active,325911,2023-10-26
+CUS065,National Technologies 065,Pharmaceutical,Mid-Market,Beijing,China,Asia,Active,95002,2023-09-14
+CUS066,Precision Systems 066,Pharmaceutical,Small Business,Sydney,Australia,Oceania,Active,43434,2023-10-02
+CUS067,Integrated Engineering 067,Energy and Utilities,Mid-Market,Nordborg,Denmark,Europe,Active,153081,2022-07-18
+CUS068,Global Manufacturing 068,Food and Beverage,Small Business,Bengaluru,India,Asia,Active,36329,2021-01-01
+CUS069,Apex Systems 069,Pharmaceutical,Small Business,Manchester,United Kingdom,Europe,Active,14432,2021-02-17
+CUS070,Industrial Industries 070,Industrial Automation,Enterprise,Nordborg,Denmark,Europe,Active,311317,2022-07-26
+CUS071,Precision Enterprises 071,Food and Beverage,Strategic,Hamburg,Germany,Europe,Active,758930,2021-03-08
+CUS072,Precision Technologies 072,Pharmaceutical,Mid-Market,Berlin,Germany,Europe,Active,96271,2019-06-23
+CUS073,Integrated Corporation 073,HVAC and Refrigeration,Strategic,Chennai,India,Asia,Active,1270173,2021-10-13
+CUS074,United Group 074,Pharmaceutical,Mid-Market,Milwaukee,USA,North America,Active,174049,2023-09-14
+CUS075,Dynamic Technologies 075,Industrial Automation,Enterprise,London,United Kingdom,Europe,Active,391076,2019-10-14
+CUS076,Advanced Enterprises 076,Chemical Processing,Mid-Market,Nordborg,Denmark,Europe,Active,166148,2022-03-12
+CUS077,Dynamic Corporation 077,Pharmaceutical,Strategic,Melbourne,Australia,Oceania,Inactive,1362557,2019-07-17
+CUS078,Apex Corporation 078,HVAC and Refrigeration,Mid-Market,Aarhus,Denmark,Europe,Active,126323,2021-06-27
+CUS079,Advanced Solutions 079,Industrial Automation,Strategic,Detroit,USA,North America,Active,1417621,2021-08-05
+CUS080,Dynamic Engineering 080,Food and Beverage,Mid-Market,Paris,France,Europe,Active,129239,2021-02-17
+CUS081,National Systems 081,Industrial Automation,Mid-Market,Berlin,Germany,Europe,Active,177534,2024-01-02
+CUS082,Dynamic Manufacturing 082,HVAC and Refrigeration,Mid-Market,Marseille,France,Europe,Active,97362,2019-05-12
+CUS083,Industrial Works 083,Food and Beverage,Small Business,Shenzhen,China,Asia,Active,15287,2019-06-12
+CUS084,National Group 084,Pharmaceutical,Mid-Market,Chennai,India,Asia,Active,147829,2020-01-21
+CUS085,Global Manufacturing 085,Chemical Processing,Small Business,Lyon,France,Europe,Active,46298,2020-10-29
+CUS086,Prime Engineering 086,Energy and Utilities,Enterprise,Bengaluru,India,Asia,Active,258596,2023-04-08
+CUS087,Prime Manufacturing 087,Pharmaceutical,Small Business,Shanghai,China,Asia,Active,30611,2022-05-12
+CUS088,Apex Technologies 088,Chemical Processing,Small Business,Brisbane,Australia,Oceania,Active,17804,2022-11-07
+CUS089,Global Group 089,HVAC and Refrigeration,Mid-Market,Chennai,India,Asia,Active,199453,2021-10-04
+CUS090,Prime Corporation 090,Chemical Processing,Mid-Market,Copenhagen,Denmark,Europe,Active,133122,2022-06-28
+CUS091,Global Solutions 091,Pharmaceutical,Small Business,Marseille,France,Europe,Active,20789,2019-12-30
+CUS092,National Corporation 092,Chemical Processing,Small Business,Bengaluru,India,Asia,Active,47380,2019-06-19
+CUS093,Dynamic Systems 093,HVAC and Refrigeration,Small Business,Shenzhen,China,Asia,Active,16359,2021-05-30
+CUS094,Industrial Manufacturing 094,Industrial Automation,Small Business,Shenzhen,China,Asia,Active,30609,2020-01-29
+CUS095,Prime Solutions 095,Pharmaceutical,Mid-Market,Milwaukee,USA,North America,Active,121315,2023-12-23
+CUS096,Industrial Systems 096,HVAC and Refrigeration,Enterprise,Marseille,France,Europe,Active,333515,2023-05-30
+CUS097,Advanced Group 097,Pharmaceutical,Small Business,Bengaluru,India,Asia,Active,47219,2021-03-31
+CUS098,Industrial Manufacturing 098,Food and Beverage,Small Business,Brisbane,Australia,Oceania,Active,30530,2021-02-14
+CUS099,Apex Systems 099,Automotive,Enterprise,Aarhus,Denmark,Europe,Active,332717,2022-11-09
+CUS100,Apex Industries 100,HVAC and Refrigeration,Enterprise,Manchester,United Kingdom,Europe,Active,342766,2021-05-09

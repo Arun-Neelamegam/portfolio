@@ -1,0 +1,9 @@
+DefectKey,DefectCategory,DefectDescription
+DF001,Dimensional,Product dimensions outside specified tolerance
+DF002,Surface,"Scratches, dents or surface damage"
+DF003,Electrical,Electrical connection or circuit failure
+DF004,Mechanical,Mechanical component malfunction
+DF005,Assembly,Incorrect or incomplete product assembly
+DF006,Packaging,Packaging damage or incorrect labelling
+DF007,Material,Raw material quality issue
+DF008,Functional,Product fails functional testing

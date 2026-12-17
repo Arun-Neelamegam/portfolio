@@ -1,0 +1,61 @@
+SupplierKey,SupplierName,SupplierCategory,SupplierType,City,Country,Region,ReliabilityScore,AverageLeadTimeDays,PaymentTerms,SupplierStatus
+SUP001,Summit Materials 001,Components,Local,Delhi,India,Asia,89,28,Net 60,Active
+SUP002,Dynamic Technologies 002,Industrial Equipment,Regional,Copenhagen,Denmark,Europe,88,27,Net 60,Active
+SUP003,Precision Supplies 003,Raw Materials,Regional,Chennai,India,Asia,86,28,Net 90,Active
+SUP004,Apex Solutions 004,Raw Materials,Local,Bengaluru,India,Asia,86,30,Net 60,Active
+SUP005,Apex Solutions 005,Components,Regional,Delhi,India,Asia,83,34,Net 45,Active
+SUP006,Northern Engineering 006,Components,Regional,Hamburg,Germany,Europe,66,30,Net 30,Active
+SUP007,United Engineering 007,Packaging Materials,International,Tokyo,Japan,Asia,67,34,Net 45,Active
+SUP008,Global Materials 008,Packaging Materials,Regional,Bengaluru,India,Asia,93,10,Net 30,Active
+SUP009,Prime Supplies 009,Industrial Equipment,Local,Nagoya,Japan,Asia,67,35,Net 90,Active
+SUP010,Global Engineering 010,Packaging Materials,International,Busan,South Korea,Asia,80,6,Net 90,Active
+SUP011,Precision Manufacturing 011,Packaging Materials,Local,Nagoya,Japan,Asia,74,9,Net 30,Active
+SUP012,Prime Supplies 012,Packaging Materials,Regional,Shenzhen,China,Asia,82,4,Net 30,Active
+SUP013,Advanced Engineering 013,Components,Regional,Munich,Germany,Europe,76,22,Net 30,Active
+SUP014,Eastern Technologies 014,Industrial Equipment,International,Guangzhou,China,Asia,86,26,Net 30,Active
+SUP015,Northern Engineering 015,Packaging Materials,Local,Marseille,France,Europe,81,16,Net 30,Active
+SUP016,Eastern Solutions 016,Components,International,Pune,India,Asia,93,36,Net 60,Active
+SUP017,United Technologies 017,Components,Regional,Seoul,South Korea,Asia,98,19,Net 30,Active
+SUP018,Summit Materials 018,Components,Local,Tokyo,Japan,Asia,91,33,Net 45,Active
+SUP019,Global Materials 019,Raw Materials,Local,Shanghai,China,Asia,81,28,Net 30,Active
+SUP020,Summit Manufacturing 020,Packaging Materials,International,Busan,South Korea,Asia,65,38,Net 60,Active
+SUP021,Precision Engineering 021,Packaging Materials,International,Incheon,South Korea,Asia,99,36,Net 60,Active
+SUP022,United Manufacturing 022,Raw Materials,Local,Guangzhou,China,Asia,84,21,Net 60,Active
+SUP023,Apex Manufacturing 023,Industrial Equipment,Local,Nordborg,Denmark,Europe,90,4,Net 30,Active
+SUP024,Northern Industries 024,Raw Materials,Regional,Chennai,India,Asia,89,41,Net 60,Active
+SUP025,Precision Materials 025,Components,Local,Detroit,USA,North America,76,21,Net 30,Active
+SUP026,Apex Components 026,Raw Materials,Regional,Mumbai,India,Asia,76,18,Net 90,Active
+SUP027,Precision Industries 027,Components,Regional,Tokyo,Japan,Asia,72,27,Net 45,Active
+SUP028,Summit Industries 028,Industrial Equipment,Local,Beijing,China,Asia,80,9,Net 30,Active
+SUP029,Precision Manufacturing 029,Components,Local,Munich,Germany,Europe,71,11,Net 60,Active
+SUP030,Global Engineering 030,Components,Regional,Tokyo,Japan,Asia,99,20,Net 60,Active
+SUP031,Apex Manufacturing 031,Packaging Materials,Local,Nagoya,Japan,Asia,98,5,Net 30,Active
+SUP032,Summit Solutions 032,Industrial Equipment,International,Nagoya,Japan,Asia,68,31,Net 45,Active
+SUP033,Global Industries 033,Components,International,Seoul,South Korea,Asia,66,37,Net 45,Active
+SUP034,Dynamic Components 034,Packaging Materials,International,Beijing,China,Asia,93,31,Net 45,Active
+SUP035,Eastern Supplies 035,Raw Materials,International,Incheon,South Korea,Asia,89,41,Net 90,Active
+SUP036,Apex Engineering 036,Packaging Materials,Local,Beijing,China,Asia,68,20,Net 45,Active
+SUP037,Apex Components 037,Raw Materials,Local,Marseille,France,Europe,88,6,Net 90,Active
+SUP038,Precision Components 038,Packaging Materials,Regional,Shenzhen,China,Asia,88,13,Net 45,Active
+SUP039,Eastern Solutions 039,Industrial Equipment,Regional,Houston,USA,North America,93,12,Net 60,Active
+SUP040,Summit Industries 040,Industrial Equipment,International,Mumbai,India,Asia,69,7,Net 45,Active
+SUP041,Apex Industries 041,Raw Materials,Local,Copenhagen,Denmark,Europe,99,20,Net 45,Active
+SUP042,Prime Supplies 042,Raw Materials,Local,Copenhagen,Denmark,Europe,89,11,Net 90,Active
+SUP043,Global Engineering 043,Industrial Equipment,Local,Pune,India,Asia,73,5,Net 30,Active
+SUP044,Summit Industries 044,Raw Materials,Regional,Tokyo,Japan,Asia,98,26,Net 90,Active
+SUP045,Northern Engineering 045,Components,Regional,Guangzhou,China,Asia,77,30,Net 30,Active
+SUP046,Global Supplies 046,Components,Regional,Guangzhou,China,Asia,67,42,Net 45,Active
+SUP047,Apex Manufacturing 047,Packaging Materials,Regional,Incheon,South Korea,Asia,97,43,Net 30,Active
+SUP048,Eastern Components 048,Industrial Equipment,Regional,Frankfurt,Germany,Europe,71,7,Net 60,Active
+SUP049,Eastern Engineering 049,Components,Local,Nagoya,Japan,Asia,94,41,Net 60,Inactive
+SUP050,Global Manufacturing 050,Packaging Materials,Local,Shanghai,China,Asia,96,15,Net 45,Active
+SUP051,Eastern Industries 051,Components,Regional,Incheon,South Korea,Asia,88,37,Net 90,Active
+SUP052,Dynamic Technologies 052,Industrial Equipment,Regional,Mumbai,India,Asia,79,32,Net 30,Active
+SUP053,Advanced Materials 053,Packaging Materials,Local,Busan,South Korea,Asia,81,14,Net 45,Active
+SUP054,United Industries 054,Packaging Materials,Local,Lyon,France,Europe,78,31,Net 90,Active
+SUP055,Prime Materials 055,Industrial Equipment,Local,Guangzhou,China,Asia,97,8,Net 60,Active
+SUP056,Prime Engineering 056,Components,Local,Munich,Germany,Europe,98,31,Net 90,Active
+SUP057,Eastern Solutions 057,Raw Materials,Regional,Nagoya,Japan,Asia,96,4,Net 60,Active
+SUP058,United Engineering 058,Raw Materials,International,Aarhus,Denmark,Europe,92,31,Net 30,Active
+SUP059,Precision Engineering 059,Industrial Equipment,Local,Milwaukee,USA,North America,67,3,Net 45,Active
+SUP060,Global Components 060,Raw Materials,Regional,Nordborg,Denmark,Europe,82,17,Net 90,Active

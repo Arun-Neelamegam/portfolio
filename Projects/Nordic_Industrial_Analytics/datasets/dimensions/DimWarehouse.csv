@@ -1,0 +1,11 @@
+WarehouseKey,WarehouseName,PlantKey,WarehouseType
+WH001,Chennai Manufacturing Raw Material Warehouse,PL001,Raw Material
+WH002,Chennai Manufacturing Finished Goods Warehouse,PL001,Finished Goods
+WH003,Hamburg Manufacturing Raw Material Warehouse,PL002,Raw Material
+WH004,Hamburg Manufacturing Finished Goods Warehouse,PL002,Finished Goods
+WH005,Nordborg Manufacturing Raw Material Warehouse,PL003,Raw Material
+WH006,Nordborg Manufacturing Finished Goods Warehouse,PL003,Finished Goods
+WH007,Milwaukee Manufacturing Raw Material Warehouse,PL004,Raw Material
+WH008,Milwaukee Manufacturing Finished Goods Warehouse,PL004,Finished Goods
+WH009,Shanghai Manufacturing Raw Material Warehouse,PL005,Raw Material
+WH010,Shanghai Manufacturing Finished Goods Warehouse,PL005,Finished Goods

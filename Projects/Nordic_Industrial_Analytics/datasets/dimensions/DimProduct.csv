@@ -1,0 +1,51 @@
+ProductKey,ProductName,ProductCategory,ProductType,UnitOfMeasure,UnitCost,SellingPrice,ReorderLevel,ProductStatus,ProductFamily
+PRD001,Hydraulic Pump,Hydraulics,Finished Good,Units,499.48,838.04,156,Active,Hydraulic Systems
+PRD002,Hydraulic Motor,Hydraulics,Finished Good,Units,748.47,1085.75,264,Active,Hydraulic Systems
+PRD003,Directional Control Valve,Hydraulics,Finished Good,Units,1050.12,1596.71,201,Active,Hydraulic Systems
+PRD004,Pressure Relief Valve,Hydraulics,Component,Units,143.18,,393,Active,Hydraulic Systems
+PRD005,Hydraulic Cylinder,Hydraulics,Finished Good,Units,317.82,423.28,326,Active,Hydraulic Systems
+PRD006,Gear Pump,Hydraulics,Finished Good,Units,765.05,958.75,394,Active,Hydraulic Systems
+PRD007,Piston Pump,Hydraulics,Finished Good,Units,765.28,1004.64,237,Active,Hydraulic Systems
+PRD008,Flow Control Valve,Hydraulics,Component,Units,590.8,,224,Active,Hydraulic Systems
+PRD009,Hydraulic Filter,Hydraulics,Component,Units,508.36,,293,Active,Hydraulic Systems
+PRD010,Hydraulic Manifold,Hydraulics,Component,Units,132.02,,356,Active,Hydraulic Systems
+PRD011,Steel Housing,Hydraulics,Raw Material,Kg,584.56,,323,Active,Hydraulic Systems
+PRD012,Hydraulic Seal,Hydraulics,Raw Material,Kg,1161.51,,291,Active,Hydraulic Systems
+PRD013,Pump Shaft,Hydraulics,Component,Units,97.88,,435,Active,Hydraulic Systems
+PRD014,Variable Frequency Drive,Drives,Finished Good,Units,1184.36,1545.49,313,Discontinued,Electric Drive Systems
+PRD015,Industrial Electric Motor,Drives,Finished Good,Units,2286.9,3124.94,409,Active,Electric Drive Systems
+PRD016,Servo Motor,Drives,Finished Good,Units,1149.12,1543.93,309,Active,Electric Drive Systems
+PRD017,Motor Controller,Drives,Component,Units,2428.52,,267,Active,Electric Drive Systems
+PRD018,Drive Inverter,Drives,Finished Good,Units,1078.6,1798.02,400,Active,Electric Drive Systems
+PRD019,Power Module,Drives,Component,Units,357.96,,264,Active,Electric Drive Systems
+PRD020,Cooling Fan,Drives,Component,Units,2408.75,,262,Active,Electric Drive Systems
+PRD021,Control Board,Drives,Component,Units,787.67,,102,Active,Electric Drive Systems
+PRD022,Copper Winding,Drives,Raw Material,Kg,2418.35,,237,Active,Electric Drive Systems
+PRD023,Motor Shaft,Drives,Component,Units,481.17,,64,Active,Electric Drive Systems
+PRD024,Bearing Assembly,Drives,Component,Units,186.75,,58,Active,Electric Drive Systems
+PRD025,Aluminium Housing,Drives,Raw Material,Kg,616.98,,112,Active,Electric Drive Systems
+PRD026,Power Cable,Drives,Raw Material,Kg,1811.11,,212,Active,Electric Drive Systems
+PRD027,Industrial Heat Exchanger,Cooling,Finished Good,Units,1130.13,1883.74,90,Active,Thermal Management
+PRD028,Refrigeration Unit,Cooling,Finished Good,Units,1545.07,2243.83,82,Active,Thermal Management
+PRD029,Industrial Condenser,Cooling,Finished Good,Units,628.67,877.83,148,Active,Thermal Management
+PRD030,Evaporator Assembly,Cooling,Component,Units,567.03,,84,Active,Thermal Management
+PRD031,Cooling Compressor,Cooling,Component,Units,303.31,,180,Active,Thermal Management
+PRD032,Expansion Valve,Cooling,Component,Units,1054.17,,304,Active,Thermal Management
+PRD033,Cooling Pump,Cooling,Finished Good,Units,168.74,264.89,395,Discontinued,Thermal Management
+PRD034,Temperature Sensor,Cooling,Component,Units,283.42,,112,Active,Thermal Management
+PRD035,Refrigerant Pipe,Cooling,Raw Material,Kg,908.13,,145,Active,Thermal Management
+PRD036,Copper Coil,Cooling,Raw Material,Kg,336.86,,280,Active,Thermal Management
+PRD037,Aluminium Fin,Cooling,Raw Material,Kg,1384.44,,85,Active,Thermal Management
+PRD038,Compressor Housing,Cooling,Component,Units,1118.07,,292,Active,Thermal Management
+PRD039,Industrial PLC Controller,Controls,Finished Good,Units,838.84,1353.6,490,Active,Industrial Control Systems
+PRD040,Pressure Sensor,Controls,Component,Units,427.19,,157,Active,Industrial Control Systems
+PRD041,Temperature Controller,Controls,Finished Good,Units,806.53,1203.91,397,Active,Industrial Control Systems
+PRD042,Digital Display Unit,Controls,Finished Good,Units,818.94,1123.96,332,Active,Industrial Control Systems
+PRD043,Industrial Flow Sensor,Controls,Finished Good,Units,741.67,1214.36,408,Active,Industrial Control Systems
+PRD044,Electronic Control Module,Controls,Component,Units,494.66,,367,Active,Industrial Control Systems
+PRD045,Signal Converter,Controls,Component,Units,134.28,,221,Active,Industrial Control Systems
+PRD046,Proximity Sensor,Controls,Component,Units,176.41,,209,Active,Industrial Control Systems
+PRD047,Circuit Board,Controls,Component,Units,641.63,,162,Active,Industrial Control Systems
+PRD048,Power Supply Unit,Controls,Component,Units,250.91,,317,Active,Industrial Control Systems
+PRD049,Control Panel,Controls,Finished Good,Units,462.61,640.9,162,Active,Industrial Control Systems
+PRD050,Sensor Connector,Controls,Component,Units,262.1,,51,Active,Industrial Control Systems

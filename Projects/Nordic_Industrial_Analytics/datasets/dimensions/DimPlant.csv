@@ -1,0 +1,6 @@
+PlantKey,PlantName,City,Country,Region,PlantType,ProductionCapacity,PlantManager,IsActive
+PL001,Chennai Manufacturing,Chennai,India,Asia,Assembly,12000,Rajesh Kumar,True
+PL002,Hamburg Manufacturing,Hamburg,Germany,Europe,Manufacturing,15000,Thomas Weber,True
+PL003,Nordborg Manufacturing,Nordborg,Denmark,Europe,Manufacturing,10000,Lars Nielsen,True
+PL004,Milwaukee Manufacturing,Milwaukee,USA,North America,Assembly,18000,Michael Anderson,True
+PL005,Shanghai Manufacturing,Shanghai,China,Asia,Manufacturing,20000,Chen Wei,True

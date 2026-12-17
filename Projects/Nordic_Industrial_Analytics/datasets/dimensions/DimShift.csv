@@ -1,0 +1,4 @@
+ShiftKey,ShiftName,StartTime,EndTime
+SH001,Morning,06:00,14:00
+SH002,Afternoon,14:00,22:00
+SH003,Night,22:00,06:00

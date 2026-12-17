@@ -1,0 +1,16 @@
+LineKey,LineName,PlantKey,Capacity
+LN001,Assembly Line 1,PL001,400
+LN002,Machining Line 2,PL001,700
+LN003,Packaging Line 3,PL001,650
+LN004,Assembly Line 1,PL002,550
+LN005,Machining Line 2,PL002,550
+LN006,Packaging Line 3,PL002,750
+LN007,Assembly Line 1,PL003,400
+LN008,Machining Line 2,PL003,700
+LN009,Packaging Line 3,PL003,450
+LN010,Assembly Line 1,PL004,400
+LN011,Machining Line 2,PL004,600
+LN012,Packaging Line 3,PL004,800
+LN013,Assembly Line 1,PL005,700
+LN014,Machining Line 2,PL005,700
+LN015,Packaging Line 3,PL005,700
