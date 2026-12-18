@@ -505,7 +505,400 @@ fact_production = pd.DataFrame(production_records)
 print("FactProduction Shape:", fact_production.shape)
 print(fact_production.head())
 
+
+
+
+production_records = []
+production_id = 1
+
+print("FactProduction Shape:", fact_production.shape)
+
+print(
+    "Zero Planned Quantities:",
+    (fact_production["PlannedQuantity"] == 0).sum()
+)
+
+print(
+    "Minimum Planned Quantity:",
+    fact_production["PlannedQuantity"].min()
+)
+
+print(
+    "Maximum Planned Quantity:",
+    fact_production["PlannedQuantity"].max()
+)
+
+
+
 fact_production.to_csv(
     dims.FACT_DIR / "fact_production.csv",
     index=False
+)
+
+print("FactProduction exported successfully!")
+
+#  : Create the probability dictiona
+
+DEFECT_PROBABILITY = {
+    "Dimensional": 0.20,
+    "Surface": 0.22,
+    "Electrical": 0.10,
+    "Mechanical": 0.12,
+    "Assembly": 0.15,
+    "Packaging": 0.05,
+    "Material": 0.08,
+    "Functional": 0.08
+}
+
+print("Total Probability:", sum(DEFECT_PROBABILITY.values()))
+
+print(
+    "Missing Defect Categories:",
+    set(dims.dim_defect["DefectCategory"])
+    - set(DEFECT_PROBABILITY.keys())
+)
+
+print(
+    "Extra Defect Categories:",
+    set(DEFECT_PROBABILITY.keys())
+    - set(dims.dim_defect["DefectCategory"])
+)
+
+
+np.random.multinomial(
+    n=10,
+    pvals=[0.20, 0.22, 0.10, 0.12, 0.15, 0.05, 0.08, 0.08]
+)
+
+# : Create allocate_defects()
+
+def allocate_defects(rejected_quantity):
+
+    if rejected_quantity <= 0:
+        return []
+
+    defect_categories = list(DEFECT_PROBABILITY.keys())
+
+    probabilities = list(DEFECT_PROBABILITY.values())
+
+    defect_quantities = np.random.multinomial(
+        n=rejected_quantity,
+        pvals=probabilities
+    )
+
+    defect_records = []
+
+    for category, quantity in zip(
+        defect_categories,
+        defect_quantities
+    ):
+
+        if quantity > 0:
+            defect_records.append({
+                "DefectCategory": category,
+                "DefectQuantity": quantity
+            })
+
+    return defect_records
+
+test_defects = allocate_defects(10)
+
+print(pd.DataFrame(test_defects))
+
+print(
+    "Total Defect Quantity:",
+    sum(item["DefectQuantity"] for item in test_defects)
+)
+
+
+#First, let's inspect the rejected production records
+
+rejected_production = fact_production[
+    fact_production["RejectedQuantity"] > 0
+]
+
+print("Total Production Records:", len(fact_production))
+
+print("Records With Rejections:", len(rejected_production))
+
+print(
+    "Total Rejected Quantity:",
+    rejected_production["RejectedQuantity"].sum()
+)
+
+print(
+    "Production Records Without Rejections:",
+    (fact_production["RejectedQuantity"] == 0).sum()
+)
+
+quality_records = []
+
+quality_id = 1
+
+for _, production in rejected_production.iterrows():
+
+    defect_allocations = allocate_defects(
+        production["RejectedQuantity"]
+    )
+
+    for defect in defect_allocations:
+
+        defect_key = dims.dim_defect.loc[
+            dims.dim_defect["DefectCategory"]
+            == defect["DefectCategory"],
+            "DefectKey"
+        ].iloc[0]
+
+        quality_records.append({
+
+
+            "QualityID": f"QUAL{quality_id:06d}",
+
+            "ProductionID": production["ProductionID"],
+
+            "DefectKey": defect_key,
+
+            "DefectQuantity": defect["DefectQuantity"]
+
+        })
+
+        quality_id += 1
+
+
+fact_quality = pd.DataFrame(quality_records)
+
+print("FactQuality Shape:", fact_quality.shape)
+
+print(fact_quality.head(10))
+
+quality_check = (
+    fact_quality
+    .groupby("ProductionID", as_index=False)
+    .agg(
+        TotalDefectQuantity=("DefectQuantity", "sum")
+    )
+)
+
+quality_check = quality_check.merge(
+    rejected_production[
+        ["ProductionID", "RejectedQuantity"]
+    ],
+    on="ProductionID",
+    how="left",
+    validate="one_to_one"
+)
+
+quality_check["Difference"] = (
+    quality_check["TotalDefectQuantity"]
+    - quality_check["RejectedQuantity"]
+)
+
+print(
+    "Total Defect Quantity:",
+    fact_quality["DefectQuantity"].sum()
+)
+
+print(
+    "Total Rejected Quantity:",
+    rejected_production["RejectedQuantity"].sum()
+)
+
+print(
+    "Quantity Mismatches:",
+    (quality_check["Difference"] != 0).sum()
+)
+
+
+# generation of fact_quality.csv dataset 
+fact_quality.to_csv(
+    dims.FACT_DIR / "fact_quality.csv",
+    index=False
+)
+
+print("FactQuality exported successfully!")
+
+warehouse_product_rules = {
+    "Raw Material": ["Raw Material", "Component"],
+    "Finished Goods": ["Finished Good"]
+}
+
+print(dims.dim_warehouse.columns.tolist())
+print(df_product.columns.tolist())
+
+
+# Generate product-warehouse assignments
+#First, create the unique list of products manufactured at each plant.
+
+plant_product = (
+    df_production_assignment[
+        ["PlantKey", "ProductKey"]
+    ]
+    .drop_duplicates()
+)
+
+
+
+plant_product = plant_product.merge(
+    df_product[
+        ["ProductKey", "ProductName", "ProductType"]
+    ],
+    on="ProductKey",
+    how="left",
+    validate="many_to_one"
+)
+
+#Next, merge the warehouse details using PlantKey:
+product_warehouse = plant_product.merge(
+    dims.dim_warehouse,
+    on="PlantKey",
+    how="inner",
+    validate="many_to_many"
+)
+
+#Now apply the warehouse allocation rules:
+
+warehouse_product_rules = {
+    "Raw Material": ["Raw Material", "Component"],
+    "Finished Goods": ["Finished Good"]
+}
+
+product_warehouse = product_warehouse[
+    product_warehouse.apply(
+        lambda row: row["ProductType"] in warehouse_product_rules[
+            row["WarehouseType"]
+        ],
+        axis=1
+    )
+].copy()
+
+
+
+# 1. Identify product families manufactured at each plant
+
+plant_family = (
+    df_production_assignment[
+        ["PlantKey", "ProductKey"]
+    ]
+    .drop_duplicates()
+    .merge(
+        df_product[["ProductKey", "ProductFamily"]],
+        on="ProductKey",
+        how="left",
+        validate="many_to_one"
+    )
+    [["PlantKey", "ProductFamily"]]
+    .drop_duplicates()
+)
+
+#2. Identify raw materials
+
+raw_materials = df_product.loc[
+    df_product["ProductType"] == "Raw Material",
+    ["ProductKey", "ProductName", "ProductType", "ProductFamily"]
+].copy()
+
+
+
+#3. Match raw materials with plant families
+raw_material_assignment = plant_family.merge(
+    raw_materials,
+    on="ProductFamily",
+    how="inner",
+    validate="many_to_many"
+)
+
+# 4. Assign the Raw Material warehouse
+
+raw_warehouses = dims.dim_warehouse.loc[
+    dim_warehouse["WarehouseType"] == "Raw Material"
+].copy()
+
+raw_material_assignment = raw_material_assignment.merge(
+    raw_warehouses[
+        ["PlantKey", "WarehouseKey", "WarehouseName", "WarehouseType"]
+    ],
+    on="PlantKey",
+    how="inner",
+    validate="many_to_one"
+)
+
+
+## 5. Combine both assignment DataFrames
+product_warehouse = pd.concat(
+    [
+        product_warehouse,
+        raw_material_assignment
+    ],
+    ignore_index=True
+)
+
+product_warehouse = product_warehouse.drop_duplicates(
+    subset=["PlantKey", "ProductKey", "WarehouseKey"]
+).reset_index(drop=True)
+
+
+# 3. Validate warehouse allocation rules
+
+invalid_assignments = product_warehouse[
+    ~product_warehouse.apply(
+        lambda row: row["ProductType"] in warehouse_product_rules[
+            row["WarehouseType"]
+        ],
+        axis=1
+    )
+]
+
+print("Invalid Warehouse Assignments:", len(invalid_assignments))
+
+
+# 4. Validate plant and warehouse consistency
+
+plant_warehouse_check = product_warehouse.merge(
+    dim_warehouse[["WarehouseKey", "PlantKey"]],
+    on=["WarehouseKey", "PlantKey"],
+    how="left",
+    indicator=True
+)
+
+print(
+    "Invalid Plant-Warehouse Combinations:",
+    (plant_warehouse_check["_merge"] != "both").sum()
+)
+
+''' 
+Important: First remove the existing empty ProductFamily column,
+ otherwise Pandas may create ProductFamily_x and ProductFamily_y.
+Use this safer version if the column already exists:
+'''
+
+product_warehouse = product_warehouse.drop(
+    columns=["ProductFamily"],
+    errors="ignore"
+)
+
+product_warehouse = product_warehouse.merge(
+    df_product[
+        ["ProductKey", "ProductFamily"]
+    ],
+    on="ProductKey",
+    how="left",
+    validate="many_to_one"
+)
+
+# 1. Define opening stock ranges
+OPENING_STOCK_RANGES = {
+    "Raw Material": (500, 2000),
+    "Component": (200, 1000),
+    "Finished Good": (50, 500)
+}
+
+#2. Generate opening stock
+
+product_warehouse["OpeningStock"] = product_warehouse[
+    "ProductType"
+].apply(
+    lambda product_type: np.random.randint(
+        OPENING_STOCK_RANGES[product_type][0],
+        OPENING_STOCK_RANGES[product_type][1] + 1
+    )
 )

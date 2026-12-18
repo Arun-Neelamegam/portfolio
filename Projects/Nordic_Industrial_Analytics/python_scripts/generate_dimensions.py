@@ -1112,6 +1112,18 @@ dim_defect.to_csv(
     index=False
 )
 
+
 print("DimDefect generated successfully!")
 print(f"Total records: {len(dim_defect)}")
 print(dim_defect)
+print(dim_defect.columns)
+
+
+
+#/////////////////////////////////////////////////////
+
+print(
+    dim_defect[
+        ["DefectKey", "DefectCategory", "DefectDescription"]
+    ]
+)
